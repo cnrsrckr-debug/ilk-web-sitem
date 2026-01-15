@@ -1,0 +1,88 @@
+body {
+    background-color: #121212;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* KART */
+.card {
+    background-color: white;
+    padding: 40px;
+    width: 350px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* BAŞLIK */
+.baslik {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    line-height: 1;
+}
+
+/* YAZI */
+#yazi {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* BUTON */
+button {
+    background-color: #ff9800;
+    border: none;
+    padding: 12px 22px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e68900;
+}
+
+/* DÜNYA ANİMASYONU (İLLÜZYON) */
+.dunya {
+    display: inline-block;
+    font-size: 32px;
+    animation: dunyaDonus 3s ease-in-out infinite;
+}
+
+@keyframes dunyaDonus {
+    0% { transform: scaleX(1); }
+    25% { transform: scaleX(0.85); }
+    50% { transform: scaleX(1); }
+    75% { transform: scaleX(0.85); }
+    100% { transform: scaleX(1); }
+}
+.card.active {
+    background-color: #f5f7ff;
+    transition: 0.3s;
+}
+@media (max-width: 600px) {
+
+    .card {
+        width: 90%;
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    #yazi {
+        font-size: 16px;
+    }
+
+    button {
+        width: 100%;
+        font-size: 15px;
+    }
+
+}
